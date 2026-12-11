@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - HC Sync for Intervals.icu</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #1A5F7A;
+            border-bottom: 3px solid #E91E63;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #1A5F7A;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #555;
+        }
+        .highlight {
+            background: #E3F2FD;
+            border-left: 4px solid #1A5F7A;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .tldr {
+            background: #FFF3E0;
+            border-left: 4px solid #E91E63;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        a {
+            color: #1A5F7A;
+        }
+        .updated {
+            color: #888;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+
+<h1>Privacy Policy</h1>
+
+<p class="updated">Last Updated: December 11, 2026</p>
+
+<div class="highlight">
+    <strong>🔒 Key Point:</strong> The developer never receives your health data. The App reads it from Health Connect, processes it on your phone, keeps a local cache on your phone, and sends the metrics listed below to your own Intervals.icu account.
+</div>
+
+<h2>Introduction</h2>
+
+<p>This Privacy Policy explains how the HC Sync for Intervals.icu mobile application (the "App") handles your information. "We" and "us" mean the App's developer.</p>
+
+<p>The App has no servers, no user accounts and no analytics. Everything it does happens on your phone, except sending data to and downloading data from your own Intervals.icu account.</p>
+
+<h2>1. What the Developer Collects</h2>
+
+<p><strong>Nothing.</strong> The developer does not receive, store or have access to:</p>
+
+<ul>
+    <li>Your health and fitness data</li>
+    <li>Your Intervals.icu API key or Athlete ID</li>
+    <li>Your location, contacts or any other personal information</li>
+</ul>
+
+<p>For Google Play's Data safety form, the values the App sends to Intervals.icu count as health and fitness data "collected", because they leave your phone, and "shared", because Intervals.icu is a third party. They go only to your own Intervals.icu account, at your direction (section 5); none of them reaches the developer.</p>
+
+<p>The App contains no analytics, advertising or crash-reporting libraries, and does not track you across apps or websites.</p>
+
+<p><strong>Crash statistics from Google Play:</strong> if you have turned on sharing of usage and diagnostics data in your Android settings, Google may give the developer anonymous crash and performance statistics for the App ("Android vitals"). They contain technical information such as the device model, the Android version and where in the code a crash happened. This is controlled by your device settings, not by the App.</p>
+
+<h2>2. Data Read from Health Connect</h2>
+
+<p>The App reads only the data types you allow in Health Connect:</p>
+
+<ul>
+    <li>Steps, floors climbed and active calories burned</li>
+    <li>Heart rate, resting heart rate and heart rate variability (HRV)</li>
+    <li>Sleep sessions and sleep stages</li>
+    <li>Weight, body fat, body water mass, bone mass and basal metabolic rate</li>
+    <li>Blood pressure, oxygen saturation (SpO2), blood glucose, respiratory rate and VO2 max</li>
+    <li>Menstruation periods and menstruation flow, to mark the days with bleeding as period days; on Android 17 and devices with the same Health Connect update, also the menstrual cycle phase (follicular or luteal) recorded for a day, under its own permission.</li>
+    <li>Fatigue symptoms, on Android 17 and devices with the same Health Connect update, under their own permission: only the severity of each fatigue record (mild, moderate or severe), never its notes.</li>
+    <li>Muscle pain symptoms, on the same devices as fatigue, under their own permission: only the severity of each muscle pain record (mild, moderate or severe), never its notes; body aches are not read.</li>
+    <li>Hydration: its daily total is read only once you choose its source in the App's settings (one app, or the sum of all apps); before that, only to show the source list described below</li>
+    <li>Food intake (energy, carbohydrates, protein and fat): its daily totals are read only once you choose its source in the App's settings (one app, or the sum of all apps, the same source for the four); before that, only to show the source list described below</li>
+</ul>
+
+<p><strong>Choosing a source:</strong> to let you choose which app a metric comes from, the App lists the apps that recorded that data recently (in the last 7 days for steps, floors, active calories and heart rate; 60 days for menstruation; 30 days for the other types) and shows, for each app, how many records and days it has and, for most types, a summary such as its average daily value. These are worked out on your phone and kept in memory only: they are never stored or sent.</p>
+
+<p><strong>When:</strong> when you open the App or sync manually; if you turn on automatic sync, in the background at the times you choose; and while the App loads past days into its cache (see section 4), which can continue in the background after you leave the App. Background reading uses Health Connect's "background access" permission. You can refuse it: automatic sync then does not run, and once you leave the App Health Connect refuses its further reads, so loading past days stops (a request already under way may still finish) and continues the next time you open the App.</p>
+
+<p><strong>Past data:</strong> Health Connect shares data from about 30 days before you first allowed the App. If you allow the App's "past data" access, asked from Local storage in its settings, it reads the same data types for older days too, back to the number of days you keep (at most 90). You can refuse or revoke it in Health Connect; older days may then be incomplete.</p>
+
+<h2>3. Processing on Your Phone</h2>
+
+<p>The data read from Health Connect is processed only on your phone:</p>
+
+<ul>
+    <li>Daily values are worked out from the records (for example total steps, sleep duration and averages)</li>
+    <li>The App computes your sleeping heart rate from your heart rate samples while asleep and, if you turn the option on, a resting heart rate from your heart rate samples using the method you choose in the settings</li>
+    <li>The values are shown next to the values already in your Intervals.icu account, so you can compare them</li>
+</ul>
+
+<h2>4. Local Cache on Your Phone</h2>
+
+<p>The App keeps the following on your phone only:</p>
+
+<ul>
+    <li><strong>Health data cache:</strong> the daily values worked out from Health Connect, the sleep sessions read from it, and the wellness values downloaded from your Intervals.icu account, so the App can show your history. All cached health data older than the retention period you set in the App (the "Last days" setting under Local storage: 7 to 90 days, 7 by default) is deleted automatically, the next time the App shows or syncs a day. When you open or return to the App, when you raise the range, and when you tap "Load missing days", the App loads the range's past days that are not on your phone yet, so those days are ready when you open them: it reads them from Health Connect and downloads their wellness values from your Intervals.icu account (a request that carries your API key and Athlete ID, see section 6). With background access, this can continue after you leave the App. It uploads no health data</li>
+    <li><strong>Sync status:</strong> when each day was last synced, a fingerprint of what was last sent for each day (a one-way hash of the values, so automatic sync can skip days that did not change; deleted after the retention period and when you change or remove your Intervals.icu account), and the last background sync error</li>
+    <li><strong>Settings:</strong> automatic sync on or off and its times, the retention period, and display and calculation options</li>
+    <li><strong>Intervals.icu credentials:</strong> see section 6</li>
+</ul>
+
+<p>The health data cache is encrypted on your phone by the App (AES-256, with a key protected by the Android Keystore), in addition to your phone's own encryption where your phone has it. Your credentials are encrypted too (see section 6). The other items are not encrypted by the App and hold no health values, only the fingerprints described above, which are derived from them. All of it is protected by Android's app sandbox: other apps cannot read it.</p>
+
+<h2>5. Data Sent to Intervals.icu</h2>
+
+<p>When you sync (manually, or automatically if you turned automatic sync on), the App sends the following daily values, over an encrypted HTTPS connection, directly from your phone to <strong>your own</strong> Intervals.icu account:</p>
+
+<ul>
+    <li>Resting heart rate, HRV and sleeping heart rate</li>
+    <li>Sleep duration</li>
+    <li>Steps and floors climbed</li>
+    <li>Hydration, in litres, from the source you chose</li>
+    <li>Food intake: energy (kcal), carbohydrates, protein and fat (grams), from the source you chose</li>
+    <li>Weight, body fat and VO2 max</li>
+    <li>Blood pressure, SpO2, blood glucose and respiratory rate</li>
+    <li>Menstrual cycle: "PERIOD" on a day with bleeding recorded, otherwise "FOLLICULAR" or "LUTEAL" when a cycle phase is recorded for the day (not when apps record different phases), as Intervals.icu's menstrual phase; nothing on other days</li>
+    <li>Fatigue: the day's most severe fatigue logged, as Intervals.icu's fatigue score (2 for mild, 3 for moderate, 4 for severe); nothing on a day without fatigue logged or with no severity given</li>
+    <li>Soreness: the day's most severe muscle pain logged, as Intervals.icu's soreness score (2 for mild, 3 for moderate, 4 for severe); nothing on a day without muscle pain logged or with no severity given</li>
+    <li>Active calories burned, resting energy (the day's latest basal metabolic rate, in kcal per day), body water (the day's body water mass as a percentage of its weight), bone mass (in kg), and sleep stages (deep, REM and light sleep, and awake time): each only to a custom field of your Intervals.icu account with the matching code, after the App has checked that field. The App never creates or changes your fields</li>
+</ul>
+
+<p>Values that Health Connect has no data for are not sent, so they do not overwrite what is already in Intervals.icu. One exception: if a value the App itself sent for one of the last 25 days is later deleted in Health Connect, the App clears that value in Intervals.icu at the next sync, so both show the same (steps, floors climbed, fatigue and soreness excepted: deleting a fatigue or muscle pain record leaves the score already sent on Intervals.icu; the cycle phase only when the App can prove the day has no period). It never clears a field it has not sent a value to, such as one only you filled in on Intervals.icu or one another service wrote. If you replace on Intervals.icu a value the App sent, the App still treats that field as its own and clears it once Health Connect has no value for that day, with the same exceptions. A metric you choose not to show or not to sync in the App's settings is not sent either. Raw heart rate samples are never sent; they are only used on your phone.</p>
+
+<p>Automatic sync reads the last three days (today and the two days before) and sends a day only when its values changed since it was last fully synced. The App also downloads the wellness values already in your Intervals.icu account to show them next to the Health Connect values, and reads whether Menstrual Cycle Tracking is on in your Intervals.icu settings, only to tell you when Intervals.icu hides the cycle phase; nothing else from your Intervals.icu profile is kept.</p>
+
+<p>Intervals.icu is a third-party service, not affiliated with the App. Its privacy policy applies to data stored there: <a href="https://intervals.icu/privacy">https://intervals.icu/privacy</a></p>
+
+<p>HC Sync for Intervals.icu is an independent, third-party application and is not affiliated with, endorsed by, or officially connected to Google, Health Connect, or Intervals.icu.</p>
+
+<h2>6. Your Intervals.icu Credentials</h2>
+
+<p>Your Intervals.icu API key and Athlete ID are stored only on your phone, encrypted with a key kept in the Android Keystore. They are sent only to Intervals.icu, to authenticate the App's requests. You can delete them at any time with "Remove Intervals.icu account" in the App's settings (see section 9).</p>
+
+<h2>7. Backups and New Phones</h2>
+
+<p>None of the App's data, including the health data cache and your credentials, is included in Android or Google backups, or copied to a new phone in a device-to-device transfer. On a new phone, you enter your Intervals.icu credentials and grant Health Connect access again, and the App reads your data from Health Connect again.</p>
+
+<h2>8. Sharing</h2>
+
+<p>The only place your data goes is your own Intervals.icu account, at your direction. The developer does not sell your data, share it with advertisers or data brokers, or use it for marketing.</p>
+
+<h2>9. Your Control and Deleting Your Data</h2>
+
+<ul>
+    <li><strong>Stop reading health data:</strong> revoke the App's permissions in Health Connect (Android Settings → Health Connect → App permissions)</li>
+    <li><strong>Stop background access:</strong> revoke background access in Health Connect. Turning off automatic sync in the App's settings stops the scheduled syncs, but while background access is allowed, loading past days can still continue after you leave the App</li>
+    <li><strong>Delete the health data cache:</strong> "Purge local cache" in the App's settings deletes all cached daily values, sleep sessions and Intervals.icu values. The App fills the cache again the next time it shows or syncs a day, as long as it still has access</li>
+    <li><strong>Delete your Intervals.icu credentials:</strong> "Remove Intervals.icu account" in the App's settings deletes your API key, your Athlete ID and the key that encrypts them, as well as all cached health data (daily values, sleep sessions and Intervals.icu values), and turns off automatic sync. If the cache cannot be deleted, the App says so and tries again the next time you save its settings. Data already in your Intervals.icu account is not affected</li>
+    <li><strong>Delete everything the App stores on your phone:</strong> Android Settings → Apps → HC Sync for Intervals.icu → Storage → Clear storage, or uninstall the App. This includes the cache, your settings and your encrypted Intervals.icu credentials</li>
+    <li><strong>Delete data sent to Intervals.icu:</strong> delete it in Intervals.icu; the App cannot delete it for you</li>
+    <li><strong>Revoke the App's access to Intervals.icu:</strong> regenerate your API key in your Intervals.icu settings</li>
+</ul>
+
+<p>Your health data itself stays in Health Connect and is managed there: <a href="https://health.google/health-connect-privacy/">https://health.google/health-connect-privacy/</a></p>
+
+<h2>10. Children</h2>
+
+<p>The App is not directed to children under 13, and the developer does not knowingly collect any information from children.</p>
+
+<h2>11. Users in the EU and Elsewhere</h2>
+
+<p>Your health data is processed and cached only on your phone, and sent only to your own Intervals.icu account, where Intervals.icu's privacy policy applies. The developer does not receive it. If you contact the developer by email, your address and message are used only to reply to you. For any question about your data or your rights, including under the GDPR, write to the address in section 14.</p>
+
+<h2>12. Changes to This Policy</h2>
+
+<p>Changes are posted at this address with a new "Last Updated" date. Significant changes are also mentioned in the App's release notes on Google Play.</p>
+
+<h2>13. Open Source</h2>
+
+<p>The App's source code will be published on GitHub under the MIT License, so you can check what this policy says in its code.</p>
+
+<h2>14. Contact</h2>
+
+<ul>
+    <li><strong>Email:</strong> <a href="mailto:loris.gd.dev+hc-sync@gmail.com">loris.gd.dev+hc-sync@gmail.com</a></li>
+</ul>
+
+<div class="tldr">
+<h2>Summary</h2>
+
+<ul>
+    <li>The developer never receives your health data: there are no servers and no analytics</li>
+    <li>The App reads the Health Connect data you allow, when you use it and, with background access, in the background for automatic sync and to finish loading past days</li>
+    <li>It processes the data on your phone and keeps an encrypted local cache there, never in backups</li>
+    <li>It sends the daily metrics listed above to your own Intervals.icu account</li>
+    <li>Your Intervals.icu credentials are encrypted on your phone</li>
+    <li>You can delete the cache or your Intervals.icu credentials in the App's settings, and clearing the App's storage or uninstalling it deletes everything it stores</li>
+</ul>
+</div>
+
+
+<hr>
+
+<p style="text-align: center; color: #888; margin-top: 40px;">
+    <a href="terms.html">Terms & Conditions →</a>
+</p>
+
+</body>
+</html>
